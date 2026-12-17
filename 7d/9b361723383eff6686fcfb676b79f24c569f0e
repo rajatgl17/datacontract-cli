@@ -1,0 +1,28 @@
+datacontract/imports/parquet_importer.py
+  s_b24c985755b348::t_696905f61f2f3d 46,52,95,108,119,146
+  s_b24c985755b348::t_2ea4d091a0beac 31
+  s_b24c985755b348::t_29574ed6970b8f 47-51,94,96-102,104-107,109,115-118,120,142-145,147
+tests/test_import_parquet.py
+  s_b24c985755b348::t_856a737925c40b 76-82,86-89,93-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7d9b361723383eff6686fcfb676b79f24c569f0e",
+  "prompts": {},
+  "humans": {
+    "h_0906978b809012": {
+      "author": "Rajat Goel <rajatgl17@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_b24c985755b348": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "fee81781-98bd-4e16-a3b6-e1566613cbbf",
+        "model": "auto-smart"
+      },
+      "human_author": "Rajat Goel <rajatgl17@gmail.com>"
+    }
+  }
+}

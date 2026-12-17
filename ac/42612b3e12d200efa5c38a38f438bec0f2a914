@@ -1,0 +1,14 @@
+CHANGELOG.md
+  h_0906978b809012 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ac42612b3e12d200efa5c38a38f438bec0f2a914",
+  "prompts": {},
+  "humans": {
+    "h_0906978b809012": {
+      "author": "Rajat Goel <rajatgl17@gmail.com>"
+    }
+  }
+}

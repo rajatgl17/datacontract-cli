@@ -1,0 +1,145 @@
+CHANGELOG.md
+  h_0906978b809012 10-18,20-25,27-53,56-60,62
+  h_0906978b809012 26
+.github/workflows/ci.yaml
+  h_0906978b809012 174,180
+.github/workflows/release.yaml
+  h_0906978b809012 192,198,248
+API.md
+  h_0906978b809012 15,18,42,96,106,116,126-127,145-146,148
+datacontract/api.py
+  h_0906978b809012 4,16,218-220,250-252,260-262,264-265,279-312,316-318,458,476-478,491-494,570-575,598,600,604-631,638,646-649,680,692,697-700,713-760,788-808,811,814-815,994-995,1067-1068,1074-1075
+datacontract/command_api.py
+  h_0906978b809012 6,64-65,76-77,88,97-105
+datacontract/command_edit.py
+  h_0906978b809012 4,8,30-31,132-137,154,175-179,209,215,229,261-262,274-275,280-283,296-351,354-357,427-435,528-534,536,550,552-553
+datacontract/data_contract.py
+  h_0906978b809012 173
+datacontract/engines/checks/sql_guard.py
+  h_0906978b809012 19-25,114-120
+datacontract/engines/data_contract_test.py
+  h_0906978b809012 17,34-40,45,77,130,133,226,250,294-305,350-365,487,525,527,588-600,611,617
+datacontract/engines/datacontract/check_azure_blob_file.py
+  h_0906978b809012 23,83,119-121,438,488-493,529-530
+datacontract/engines/http_api.py
+  h_0906978b809012 5,36-63,126-138
+datacontract/engines/ibis/connections/connect.py
+  h_0906978b809012 15,24,88-91,98-99,107-108,182,687-688,690,695,708-721,741-755,757-758,763
+datacontract/engines/ibis/connections/duckdb_connection.py
+  h_0906978b809012 33-61,73-74,125,147,153,158,167,172,246-249,280,288-289,292,296-300,303,310,313,332,764-765,770,772-774,776,778
+datacontract/engines/ibis/ibis_check_execute.py
+  h_0906978b809012 25,35,1771-1774
+datacontract/engines/ibis/native_type.py
+  h_0906978b809012 33,182-190,281,294,308,324,337,349-350,361-362,399,414-415
+datacontract/engines/ibis/snowflake_structured_types.py
+  h_0906978b809012 10,132
+datacontract/export/dbt_exporter.py
+  h_0906978b809012 1-2,12-13,79-80,84-87,91
+datacontract/export/duckdb_type_converter.py
+  h_0906978b809012 69-70
+datacontract/export/go_exporter.py
+  h_0906978b809012 124-127,147
+datacontract/export/html_exporter.py
+  h_0906978b809012 3,22-26,37
+datacontract/export/pydantic_exporter.py
+  h_0906978b809012 8,37-39,81,102-103,167-169,213-215,239,241-242,245-248,279,283
+datacontract/export/python_identifier.py
+  h_0906978b809012 1-19
+datacontract/export/spark_exporter.py
+  h_0906978b809012 13,116,119-131,464
+datacontract/export/sql_exporter.py
+  h_0906978b809012 6,49,60,71,101,126-127,131,133,135,146,148,152,160,180-183,186-187,211,217-220,222-223,226,259-269,278,280,282-284,286-288,290,292,294,301,322-327
+datacontract/export/sql_identifier.py
+  h_0906978b809012 1-51
+datacontract/export/sql_type_converter.py
+  h_0906978b809012 7,543,827,1057
+datacontract/export/sqlalchemy_exporter.py
+  h_0906978b809012 8,49-51,112-113,167,169,189,191-193,200,210
+datacontract/imports/csv_importer.py
+  h_0906978b809012 28-29,32,37,39,79,87-90,116
+datacontract/imports/object_storage_importer.py
+  h_0906978b809012 168,179
+datacontract/integration/dbt_sync.py
+  h_0906978b809012 49-78,590,682-684,734,741-742,759,3135
+datacontract/lint/resolve.py
+  h_0906978b809012 5-6,18-19,177,187-188,200,211,785-796,806,852,882-889,998-1011,1019,1025-1052,1061-1075
+datacontract/lint/schema.py
+  h_0906978b809012 11-16,27-31,43-44,73-95
+datacontract/templates/macros/context.html
+  h_0906978b809012 39
+datacontract/templates/partials_odcs/fundamentals.html
+  h_0906978b809012 22
+datacontract/templates/partials_odcs/sla.html
+  h_0906978b809012 98
+datacontract/templates/partials_odcs/support.html
+  h_0906978b809012 39,67
+datacontract/templates/partials_odcs/team.html
+  h_0906978b809012 27,194
+datacontract/templates/partials_odcs/term_of_use.html
+  h_0906978b809012 24
+docs/docs/api.md
+  h_0906978b809012 21,24,28-29,45,60,70,82,94,139,145-147,151,153-155,157-158,162-164,166-167,183
+docs/docs/quality-rules/sql.md
+  h_0906978b809012 91-93
+pyproject.toml
+  h_0906978b809012 3,60
+tests/test_api.py
+  h_0906978b809012 1,9,23-31,499-541,796-797,799,801,804-807,810-813,816-823,825-828,830-834,875-878,985-1052,1383-1611
+tests/test_api_concurrency.py
+  h_0906978b809012 16,19-20,50-54,129,133,148-151,165,168,173,189-191
+tests/test_command_api.py
+  h_0906978b809012 5,43,49-73
+tests/test_command_api_options.py
+  h_0906978b809012 8,21
+tests/test_connect_mysql.py
+  h_0906978b809012 3-4,26,54,73-74,80,90-103
+tests/test_connect_sqlserver.py
+  h_0906978b809012 356-384
+tests/test_dbt_sync.py
+  h_0906978b809012 3990-4071
+tests/test_edit.py
+  h_0906978b809012 12-13,27,39-44,50-53,58,139-140,153-155,170,245-249,274-363,370,400,412,418,423-441
+tests/test_export_dbt_staging_sql.py
+  h_0906978b809012 1-3,5,39,47-105
+tests/test_export_go.py
+  h_0906978b809012 1-2,7,32-110
+tests/test_export_html.py
+  h_0906978b809012 2-3,6-7,11,418-460
+tests/test_export_pydantic.py
+  h_0906978b809012 10-11,364-443
+tests/test_export_spark.py
+  h_0906978b809012 1,9,67-99
+tests/test_export_sql.py
+  h_0906978b809012 3-6,11-12,480-650
+tests/test_export_sql_query.py
+  h_0906978b809012 1-3,8,66-78
+tests/test_export_sqlalchemy.py
+  h_0906978b809012 9-10,135-184
+tests/test_ibis_check_execute.py
+  h_0906978b809012 3,236-248
+tests/test_import_csv.py
+  h_0906978b809012 104-116
+tests/test_lint.py
+  h_0906978b809012 1,49-85
+tests/test_lint_schema.py
+  h_0906978b809012 5,11,97-133
+tests/test_native_type_schema_scope.py
+  h_0906978b809012 11,13-14,16,18,108-152
+tests/test_test_azure_blob_file.py
+  h_0906978b809012 17,20,465-501
+tests/test_untrusted_contract.py
+  h_0906978b809012 9-10,14-20,22,26,28-36,38-43,132-167,414-631,652-668,687-710
+tests/test_untrusted_contract_variables.py
+  h_0906978b809012 10,23-25,53,59,173,210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "364454519bdbc878e75bb4f1eb4490a53c0fe272",
+  "prompts": {},
+  "humans": {
+    "h_0906978b809012": {
+      "author": "Rajat Goel <rajatgl17@gmail.com>"
+    }
+  }
+}
